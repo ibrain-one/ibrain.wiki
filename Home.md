@@ -4,7 +4,7 @@ Welcome to the iBrain One Documentation. This comprehensive guide is designed to
 
 ## Introduction
 Start here to get an overview of iBrain One, its purpose, and potential in revolutionizing web interactions through AI.
-- [Introduction to iBrain One](Introduction)
+- [Read](Introduction)
 
 ## Application Architecture
 Dive deep into the architectural design of iBrain One, exploring the high-level structure, file organization, and the concept of macro awareness.
