@@ -19,14 +19,12 @@ State is managed using React's state hooks, with the following key pieces of inf
 ### Task States
 This diagram aims to provide a clear visualization of the task lifecycle, capturing the dynamic behavior of tasks as they move through different states in response to events, which is essential for designing and optimizing the task management system.
 
-![](https://cdn-0.plantuml.com/plantuml/dpng/LP3Dgi8m48NtynHpjnVw2fUM2rsxK5o8I9eCxT3yb6GgYFZkjg66kag-4-RZPEeaAihiBFp8G8wmiqgFrUYv7mG6DeJa9dcWeQGZJyB10y3bzufLzOS7yePz3x1TSjXeuJi1B6gXZV09Y3aeCuLZq9JILwJcHARWMR4ipxTJeWWl-9XRzihknF_1JPPaDzXq8Uxvo8x2B8LRnPRCgjnQhlMp5Y0VELW-2pLvisxf3G00)
+![](https://cdn-0.plantuml.com/plantuml/dpng/JO_Boi8m48NtynJpRt_eAqYBq7KNYWiHIPEX7PfBIQQ2YEzkxtILV1-SmvayYOeoE0j_qf8ZhAtINTPvRbg1bWqXkLxUQ2ZfoBrmy01m_tzWbfsm8c_ODm3hPvQ55duHm5Wjj19-074HLGoQKffYcxefbf6VrqGHlh15I_RA7fBdu7fBGcOtHHtYaI_iA0ooSwdOafagbndJlgKMO7vcCLu3ENapEFi3)
 
 ### Definitions:
 - **Pending**: Represents a task that has been added to the system but hasn't started yet. It transitions back to itself when a task is added.
 - **Active**: A composite state representing different stages of task execution:
-  - **Pending**: Sub-state indicating the task hasn't started yet.
   - **Processing**: Sub-state indicating the task is in progress.
-  - **Paused**: Sub-state indicating the task is paused.
   - **Waiting_User**: Sub-state indicating the task is waiting for user input.
 - **Final**: Represents the final states a task can reach:
   - **Completed**: Task completed successfully.
@@ -46,9 +44,7 @@ hide empty description
 Pending --> Active
 
 state Active {
-  state Pending
   state Processing
-  state Paused
   state Waiting_User
 }
 
@@ -71,8 +67,6 @@ Final --> [*]
     - `description` (string): Describes the task.
     - `executeFn` ((signal: AbortSignal) => Promise<void>): The task function, accepting an `AbortSignal` for abort control.
     - `options` (TaskOptions): Configuration options including `timeout`, `retry`, and `onAbort`.
-- **pauseTask(taskId)**: Pauses the specified task.
-- **resumeTask(taskId)**: Resumes the specified paused task.
 - **abortTask(taskId)**: Aborts the specified task.
 
 ### TypeScript Types
@@ -81,7 +75,7 @@ interface Task {
   id: string;
   description: string;
   executeFn: (signal: AbortSignal) => Promise<void>;
-  status: 'Pending' | 'Processing' | 'Completed' | 'Waiting_User' | 'Paused' | 'Aborted';
+  status: 'Pending' | 'Processing' | 'Waiting_User' | 'Aborted' | 'Completed' | 'Failed' | 'Timeout';
   createdAt: Date;
   updatedAt?: Date;
   completedAt?: Date;
@@ -92,6 +86,7 @@ interface TaskOptions {
   timeout?: number;
   retry?: number;
   onAbort?: () => void;
+  onTimeout?: () => void;
 }
 
 type TaskHistoryEntry = Omit<Task, 'executeFn'>;
