@@ -5,7 +5,7 @@ Welcome to the iBrain One project documentation. This comprehensive guide is des
 iBrain One is a decentralized platform designed to change the way we interact with digital environments through conversational AI aiming to deprecate keyboard and mouse. It simplifies complex tasks, making technology more accessible and intuitive.
 
 ## Executive Summary
-- [**Introduction**](Introduction)
+- [**Introduction**](Home)
 
 ## Application Architecture
 
