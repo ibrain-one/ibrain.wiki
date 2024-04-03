@@ -1,5 +1,3 @@
-# iBrain One Documentation
-
 Welcome to the iBrain One project documentation. This comprehensive guide is designed to provide you with all the information you need to understand, navigate, and contribute to the iBrain One project. Below is an overview of the key sections of our documentation.
 
 ## What is it?
