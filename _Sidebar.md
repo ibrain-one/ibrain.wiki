@@ -1,7 +1,5 @@
 # iBrain One Documentation
 
-Welcome to the iBrain One Documentation. This guide provides a comprehensive overview of the iBrain One platform, including its architecture, core functionalities, and how to leverage its features for building intuitive, AI-driven applications.
-
 - [Introduction](Introduction)
 - **Application Architecture**
   - [High-Level Architecture](Application-High-Level-Architecture)
