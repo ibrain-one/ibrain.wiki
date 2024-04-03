@@ -2,9 +2,9 @@
 
 - [Introduction](Introduction)
 - **Application Architecture**
-  - [High-Level Architecture](Application-High‐Level-Architecture)
-  - [File Structure](Application-File-Structure)
-  - [Macro Awareness](Application-Macro-Awareness)
+  - [High-Level Architecture](architecture/Application-High‐Level-Architecture)
+  - [File Structure](architecture/Application-File-Structure)
+  - [Macro Awareness](architecture/Application-Macro-Awareness)
 - **Hooks**
   - [useBrainstack](useBrainstack-Hook)
   - [useCommunicationManager](useCommunicationManager-Hook)
