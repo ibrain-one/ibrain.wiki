@@ -1,13 +1,10 @@
 # iBrain One Documentation
 
-- [Home](0-‐-iBrain-One)
+- [Introduction](0-‐-iBrain-One)
 - **Application Architecture**
-  - [File Structure](Application-File-Structure)
   - [High-Level Architecture](Application-High‐Level-Architecture)
+  - [File Structure](Application-File-Structure)
   - [Macro Awareness](Application-Macro-Awareness)
-- **Scenarios**
-  - [User Verifies iBrain's Presence](S001-‐-Scenario-User-Verifies-iBrain's-Presence)
-  - [Dynamic Contextual Inquiry with iBrain](S002-‐-Scenario-Dynamic-Contextual-Inquiry-with-iBrain)
 - **Hooks**
   - [useBrainstack](useBrainstack-Hook)
   - [useCommunicationManager](useCommunicationManager-Hook)
@@ -15,7 +12,10 @@
   - [useSpeech2Text](useSpeech2Text-Hook)
   - [useTaskManager](useTaskManager-Hook)
   - [useText2Speech](useText2Speech-Hook)
-- **Tool Specification**
+- **Tool**
   - [Specification](Tool-Specification)
 - **Use Cases**
   - [Summary](Use-Cases-Summary)
+  - **Scenarios**
+    - [User Verifies iBrain's Presence](S001-‐-Scenario-User-Verifies-iBrain's-Presence)
+    - [Dynamic Contextual Inquiry with iBrain](S002-‐-Scenario-Dynamic-Contextual-Inquiry-with-iBrain)
