@@ -1,42 +1,53 @@
-Welcome to the iBrain One project documentation. This comprehensive guide is designed to provide you with all the information you need to understand, navigate, and contribute to the iBrain One project. Below is an overview of the key sections of our documentation.
+# iBrain One Documentation
 
-## What is it?
+Welcome to the iBrain One Documentation. This guide provides a comprehensive overview of the iBrain One platform, including its architecture, core functionalities, and how to leverage its features for building intuitive, AI-driven applications.
 
-iBrain One is a decentralized platform designed to change the way we interact with digital environments through conversational AI aiming to deprecate keyboard and mouse. It simplifies complex tasks, making technology more accessible and intuitive.
+- [Introduction](Introduction)
+- **Application Architecture**
+  - [High-Level Architecture](Application-High-Level-Architecture)
+  - [File Structure](Application-File-Structure)
+  - [Macro Awareness](Application-Macro-Awareness)
 
-## Executive Summary
-- [**Introduction**](Home)
+- **Brainstack Framework**
+  - **Overview**
+    The Brainstack Framework is a suite of packages designed to enhance application development with iBrain One, providing essential tools for state management, event handling, logging, and more. Each package is tailored to integrate seamlessly with the iBrain One ecosystem, ensuring developers have access to powerful, modular tools for building scalable, maintainable applications.
+  - **Packages**
+    - **@brainstack/react**
+      - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/react)
+      - [npm Package](https://www.npmjs.com/package/@brainstack/react)
+      - [Documentation](brainstack_react.md)
+    - **@brainstack/state**
+      - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/state)
+      - [npm Package](https://www.npmjs.com/package/@brainstack/state)
+      - [Documentation](brainstack_state.md)
+    - **@brainstack/hub**
+      - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/hub)
+      - [npm Package](https://www.npmjs.com/package/@brainstack/hub)
+      - [Documentation](brainstack_hub.md)
+    - **@brainstack/store**
+      - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/store)
+      - [npm Package](https://www.npmjs.com/package/@brainstack/store)
+      - [Documentation](brainstack_store.md)
+    - **@brainstack/log**
+      - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/store)
+      - [npm Package](https://www.npmjs.com/package/@brainstack/log)
+      - [Documentation](brainstack_log.md)
 
-## Application Architecture
+- **Hooks**
+  - [useBrainstack](useBrainstack-Hook)
+  - [useCommunicationManager](useCommunicationManager-Hook)
+  - [useIBrain](useIBrain-Hook)
+  - [useSpeech2Text](useSpeech2Text-Hook)
+  - [useTaskManager](useTaskManager-Hook)
+  - [useText2Speech](useText2Speech-Hook)
 
-- [**High-Level Architecture**](Application-High-Level-Architecture): Overview of the system's architecture, focusing on its modular design and how different components interact.
-- [**File Structure**](Application-File-Structure): Detailed explanation of the project's directory structure, helping developers find their way around the codebase.
-- [**Macro Awareness**](Application-Macro-Awareness): Insights into how iBrain One maintains a global understanding of user interactions and system state.
+- **Tool**
+  - [Specification](Tool-Specification)
 
-## Hooks
+- **Use Cases**
+  - [Summary](Use-Cases-Summary)
 
-iBrain One leverages custom React hooks for efficient state management and integration with various services:
+- **Scenarios**
+  - [User Verifies iBrain's Presence](S001-Scenario-User-Verifies-iBrain's-Presence)
+  - [Dynamic Contextual Inquiry with iBrain](S002-Scenario-Dynamic-Contextual-Inquiry-with-iBrain)
 
-- [**useBrainstack**](useBrainstack-Hook): Manages global state and facilitates communication between components.
-- [**useCommunicationManager**](useCommunicationManager-Hook): Handles sending and receiving messages to/from the backend.
-- [**useIBrain**](useIBrain-Hook): Core hook for integrating conversational AI capabilities.
-- [**useSpeech2Text**](useSpeech2Text-Hook): Converts spoken language into text.
-- [**useTaskManager**](useTaskManager-Hook): Manages asynchronous tasks and operations.
-- [**useText2Speech**](useText2Speech-Hook): Synthesizes speech from text inputs.
-
-## Tool Specification
-
-- [**Specification**](Tool-Specification): Details the specifications for tools developed as part of the iBrain One project, including their purposes and functionalities.
-
-## Use Cases
-
-- [**Summary**](Use-Cases-Summary): A compilation of use cases, demonstrating the practical applications and benefits of iBrain One.
-
-## Scenarios
-
-Real-world scenarios showcasing iBrain One in action:
-
-- [**User Verifies iBrain's Presence**](S001-Scenario-User-Verifies-iBrains-Presence): How users can confirm iBrain One's availability for assistance.
-- [**Dynamic Contextual Inquiry with iBrain**](S002-Scenario-Dynamic-Contextual-Inquiry-with-iBrain): Illustrates iBrain One's capability to engage in dynamic, context-aware conversations.
-
-This documentation is a living document, continually updated to reflect the latest developments and features of iBrain One. We encourage community contributions and feedback to help us improve and expand our documentation.
