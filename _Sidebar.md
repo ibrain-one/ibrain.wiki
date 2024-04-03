@@ -2,10 +2,9 @@
 
 - [Introduction](Introduction)
 - **Application Architecture**
-  - [High-Level Architecture](Application-High-Level-Architecture)
+  - [High-Level Architecture](Application-High‐Level-Architecture)
   - [File Structure](Application-File-Structure)
   - [Macro Awareness](Application-Macro-Awareness)
-
 - **Brainstack Framework**
   - **@brainstack/react**
     - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/react)
@@ -27,7 +26,6 @@
     - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/store)
     - [npm Package](https://www.npmjs.com/package/@brainstack/log)
     - [Documentation](brainstack_log)
-
 - **Hooks**
   - [useBrainstack](useBrainstack-Hook)
   - [useCommunicationManager](useCommunicationManager-Hook)
@@ -35,14 +33,11 @@
   - [useSpeech2Text](useSpeech2Text-Hook)
   - [useTaskManager](useTaskManager-Hook)
   - [useText2Speech](useText2Speech-Hook)
-
 - **Tool**
   - [Specification](Tool-Specification)
-
 - **Use Cases**
   - [Summary](Use-Cases-Summary)
-
 - **Scenarios**
-  - [User Verifies iBrain's Presence](S001-Scenario-User-Verifies-iBrain's-Presence)
-  - [Dynamic Contextual Inquiry with iBrain](S002-Scenario-Dynamic-Contextual-Inquiry-with-iBrain)
+  - [User Verifies iBrain's Presence](scenario1)
+  - [Dynamic Contextual Inquiry with iBrain](scenario2)
 

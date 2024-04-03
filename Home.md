@@ -4,7 +4,7 @@ Welcome to the iBrain One Documentation. This guide provides a comprehensive ove
 
 - [Introduction](Introduction)
 - **Application Architecture**
-  - [High-Level Architecture](Application-High-Level-Architecture)
+  - [High-Level Architecture](Application-High‐Level-Architecture)
   - [File Structure](Application-File-Structure)
   - [Macro Awareness](Application-Macro-Awareness)
 
@@ -48,6 +48,6 @@ Welcome to the iBrain One Documentation. This guide provides a comprehensive ove
   - [Summary](Use-Cases-Summary)
 
 - **Scenarios**
-  - [User Verifies iBrain's Presence](S001-Scenario-User-Verifies-iBrain's-Presence)
-  - [Dynamic Contextual Inquiry with iBrain](S002-Scenario-Dynamic-Contextual-Inquiry-with-iBrain)
+  - [User Verifies iBrain's Presence](scenario1)
+  - [Dynamic Contextual Inquiry with iBrain](scenario2)
 
