@@ -1,6 +1,6 @@
 # iBrain One Documentation
 
-- [Introduction](0-‐-iBrain-One)
+- [Introduction](Introduction)
 - **Application Architecture**
   - [High-Level Architecture](Application-High‐Level-Architecture)
   - [File Structure](Application-File-Structure)
