@@ -11,7 +11,7 @@
   - [@brainstack/hub](brainstack_hub)
   - [@brainstack/store](brainstack_store)
   - [@brainstack/log](brainstack_log)
-- [**Hooks**](hooks.md)
+- [**Hooks**](hooks)
   - [useBrainstack](useBrainstack-Hook)
   - [useDevtools](useDevtools)
   - [useCommunicationManager](useCommunicationManager-Hook)
