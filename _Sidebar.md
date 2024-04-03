@@ -28,6 +28,7 @@
     - [Documentation](brainstack_log)
 - **Hooks**
   - [useBrainstack](useBrainstack-Hook)
+  - [useDevtools](useDevtools)
   - [useCommunicationManager](useCommunicationManager-Hook)
   - [useIBrain](useIBrain-Hook)
   - [useSpeech2Text](useSpeech2Text-Hook)

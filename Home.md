@@ -40,6 +40,7 @@ Welcome to the iBrain One Documentation. This guide provides a comprehensive ove
   - [useSpeech2Text](useSpeech2Text-Hook)
   - [useTaskManager](useTaskManager-Hook)
   - [useText2Speech](useText2Speech-Hook)
+  - [useDevtools](useDevtools)
 
 - **Tool**
   - [Specification](Tool-Specification)
