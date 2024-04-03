@@ -1,32 +1,17 @@
-# iBrain One Documentation
+# iBrain One Wiki
 
 - [Introduction](Introduction)
 - **Application Architecture**
   - [High-Level Architecture](Application-High‐Level-Architecture)
   - [File Structure](Application-File-Structure)
   - [Macro Awareness](Application-Macro-Awareness)
-- **Brainstack Framework**
-  - **@brainstack/react**
-    - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/react)
-    - [npm Package](https://www.npmjs.com/package/@brainstack/react)
-    - [Documentation](brainstack_react)
-  - **@brainstack/state**
-    - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/state)
-    - [npm Package](https://www.npmjs.com/package/@brainstack/state)
-    - [Documentation](brainstack_state)
-  - **@brainstack/hub**
-    - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/hub)
-    - [npm Package](https://www.npmjs.com/package/@brainstack/hub)
-    - [Documentation](brainstack_hub)
-  - **@brainstack/store**
-    - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/store)
-    - [npm Package](https://www.npmjs.com/package/@brainstack/store)
-    - [Documentation](brainstack_store)
-  - **@brainstack/log**
-    - [GitHub Repository](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/store)
-    - [npm Package](https://www.npmjs.com/package/@brainstack/log)
-    - [Documentation](brainstack_log)
-- **Hooks**
+- [**Brainstack Framework**](brainstack_framework)
+  - [@brainstack/react Documentation](brainstack_react)
+  - [@brainstack/state Documentation](brainstack_state)
+  - [@brainstack/hub Documentation](brainstack_hub)
+  - [@brainstack/store Documentation](brainstack_store)
+  - [@brainstack/log Documentation](brainstack_log)
+- [**Hooks**](hooks.md)
   - [useBrainstack](useBrainstack-Hook)
   - [useDevtools](useDevtools)
   - [useCommunicationManager](useCommunicationManager-Hook)
@@ -36,9 +21,7 @@
   - [useText2Speech](useText2Speech-Hook)
 - **Abstrations**
   - [createTool](createTool)
-- **Use Cases**
-  - [Summary](Use-Cases-Summary)
-- **Scenarios**
+- [**Use Cases**](Use-Cases-Summary)
   - [User Verifies iBrain's Presence](scenario1)
   - [Dynamic Contextual Inquiry with iBrain](scenario2)
 - **Standards Definition**

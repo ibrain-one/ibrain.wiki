@@ -14,15 +14,11 @@ Dive deep into the architectural design of iBrain One, exploring the high-level 
 
 ## Brainstack Framework
 Discover the Brainstack Framework, a collection of packages designed to enhance your application development with state management, event handling, and logging capabilities.
-- **@brainstack/react**: Simplify React integration with Brainstack. [GitHub](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/react) | [npm](https://www.npmjs.com/package/@brainstack/react) | [Documentation](brainstack_react)
-- **@brainstack/state**: Manage application state efficiently. [GitHub](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/state) | [npm](https://www.npmjs.com/package/@brainstack/state) | [Documentation](brainstack_state)
-- **@brainstack/hub**: Handle events seamlessly across your app. [GitHub](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/hub) | [npm](https://www.npmjs.com/package/@brainstack/hub) | [Documentation](brainstack_hub)
-- **@brainstack/store**: A robust solution for state storage. [GitHub](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/store) | [npm](https://www.npmjs.com/package/@brainstack/store) | [Documentation](brainstack_store)
-- **@brainstack/log**: Enhance logging within your application. [GitHub](https://github.com/Infinisoft-inc/public/tree/ab88f9a669b12d6aac9b6f720a9f42b32f1684a4/Packages/%40brainstack/store) | [npm](https://www.npmjs.com/package/@brainstack/log) | [Documentation](brainstack_log)
+- [Overview](brainstack_framework)
 
 ## Hooks
 Utilize custom React hooks designed for seamless integration with iBrain One's ecosystem, enhancing functionality and user experience.
-- [Explore Hooks](Hooks-Overview)
+- [Overview](hooks)
 
 ## Abstractions
 Learn about the abstractions provided by iBrain One, including tools for creating dynamic, reusable components and functionalities.
