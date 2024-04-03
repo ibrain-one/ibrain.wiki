@@ -34,11 +34,18 @@
   - [useSpeech2Text](useSpeech2Text-Hook)
   - [useTaskManager](useTaskManager-Hook)
   - [useText2Speech](useText2Speech-Hook)
-- **Tool**
-  - [Specification](Tool-Specification)
+- **Abstrations**
+  - [createTool](createTool)
 - **Use Cases**
   - [Summary](Use-Cases-Summary)
 - **Scenarios**
   - [User Verifies iBrain's Presence](scenario1)
   - [Dynamic Contextual Inquiry with iBrain](scenario2)
+- **Standards Definition**
+  - [Microapp](standard_microapp_definition)
+  - [Hook](standard_react_hook_defintion)
+  - [Task](standard_task_definition)
+  - [Tool](standard_tool_definition)
+  - [Use Case Scenario](standard_usercase_scenario_definition)
+
 
