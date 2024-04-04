@@ -38,6 +38,7 @@
   - [useSpeech2Text](useSpeech2Text-Hook)
   - [useText2Speech](useText2Speech-Hook)
   - useAwarness
+  - usePlanManager
 - Tasks
   - createAITask
   - createTalkTask
