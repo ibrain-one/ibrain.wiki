@@ -23,6 +23,7 @@ Utilize custom React hooks designed for seamless integration with iBrain One's e
 ## Abstractions
 Learn about the abstractions provided by iBrain One, including tools for creating dynamic, reusable components and functionalities.
 - [Creating Tools with createTool](createTool)
+- [createUsePromptBuilder](createUsePromptBuilder)
 
 ## Use Cases
 Explore the practical applications of iBrain One through detailed programming use cases designed for testing. These scenarios illustrate the adaptability and effectiveness of iBrain One in addressing diverse programming challenges and complex problem-solving tasks.
@@ -30,6 +31,7 @@ Explore the practical applications of iBrain One through detailed programming us
 
 ## Standards Definition
 Dive into the standards definitions for microapps, hooks, tasks, tools, and use case scenarios, establishing a foundation for development consistency and best practices.
+- [Generic Abstraction Factory](standard_generic_abstraction_definition)
 - [Microapp Standard Definition](standard_microapp_definition)
 - [React Hook Standard Definition](standard_react_hook_defintion)
 - [Task Standard Definition](standard_task_definition)
