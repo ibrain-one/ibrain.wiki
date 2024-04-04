@@ -25,11 +25,9 @@ This diagram aims to provide a clear visualization of the task lifecycle, captur
 - **Pending**: Represents a task that has been added to the system but hasn't started yet. It transitions back to itself when a task is added.
 - **Active**: A composite state representing different stages of task execution:
   - **Processing**: Sub-state indicating the task is in progress.
-  - **Waiting_User**: Sub-state indicating the task is waiting for user input.
 - **Final**: Represents the final states a task can reach:
   - **Completed**: Task completed successfully.
   - **Aborted**: Task aborted before completion.
-  - **Timeout**: Task timed out.
   - **Failed**: Task failed for some reason.
 
 
@@ -45,14 +43,12 @@ Pending --> Active
 
 state Active {
   state Processing
-  state Waiting_User
 }
 
 
 state Final {
   state Completed
   state Aborted
-  state Timeout
   state Failed
 }
 
@@ -75,8 +71,7 @@ interface Task {
   id: string;
   description: string;
   executeFn: (signal: AbortSignal) => Promise<void>;
-  status: 'Pending' | 'Processing' | 'Waiting_User' | 'Aborted' | 'Completed' | 'Failed' | 'Timeout';
-  createdAt: Date;
+  status: 'Pending' | 'Processing' | 'Aborted' | 'Completed' | 'Failed' 
   updatedAt?: Date;
   completedAt?: Date;
   options: TaskOptions;

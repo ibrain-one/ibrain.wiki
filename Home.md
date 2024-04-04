@@ -22,8 +22,10 @@ Utilize custom React hooks designed for seamless integration with iBrain One's e
 
 ## Abstractions
 Learn about the abstractions provided by iBrain One, including tools, factory for creating dynamic, reusable components and functionalities.
-- [Creating Tools with createTool](createTool)
+- [Creating Tools with createToolFactory](createToolFactory)
+- [Creating Tasks with createTaskFactory](createTaskFactory)
 - [Create Prompt Builder with createUsePromptBuilder](createUsePromptBuilder)
+- [Create useIBrain Hook with createUseIBrain](createUseIBrain)
 
 ## Use Cases
 Explore the practical applications of iBrain One through detailed programming use cases designed for testing. These scenarios illustrate the adaptability and effectiveness of iBrain One in addressing diverse programming challenges and complex problem-solving tasks.

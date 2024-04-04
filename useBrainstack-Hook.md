@@ -1,181 +1,82 @@
+# `useIBrain` Hook Specification
+
 ## Overview
 
-`useBrainstack` is a custom React hook provided by the `@brainstack/react` library, designed to facilitate state management and event-driven interactions in React applications. It serves as the primary interface for components to interact with the global state and event hub provided by BrainStack.
+`useIBrain` is a sophisticated, generic React hook designed for seamless integration with AI capabilities, particularly with large language models. It orchestrates cognitive processes and dynamic interactions with AI, processing user inputs, navigating complex decision-making processes, and executing actions within a structured framework of tools and tasks. Its standout feature is the ability to dynamically adapt to different microapps within the ecosystem, enabling customized AI interactions based on specific domain requirements.
 
 ## Responsibilities
 
-- **State Management**: Allows components to access and mutate a shared global state.
-- **Event Handling**: Enables components to listen for global events and emit events to the global event hub.
-- **Logging**: Provides access to a logging interface for debugging and tracking application behavior.
+- **Dynamic AI Communication**: Facilitates real-time interactions with AI models to process user inputs, ensuring contextually relevant and coherent responses.
+- **Adaptive Task Management**: Dynamically manages tasks by breaking down complex requests into actionable steps using a mix of predefined and AI-recommended tools.
+- **Event-Driven Modular Workflow**: Leverages BrainStack to emit and listen for events, enabling a modular system that updates in real-time based on AI insights and task outcomes.
+- **Customizable Tool Invocation**: Allows dynamic invocation of tools based on AI recommendations, tailored to the specific needs of each microapp within the ecosystem.
 
 ## Dependencies
 
-- `@brainstack/react`: This hook is part of the `@brainstack/react` library and requires the library to be installed and properly configured in your project.
+- **OpenAI SDK**: Essential for interactions with OpenAI's language models.
+- **BrainStack**: Employed for state management, event handling, and facilitating seamless communication across the application.
+
+## Lifecycle
+
+![](https://www.plantuml.com/plantuml/dpng/VP91Rnen48Nl_8ff3bKZKVKUYIg4L0g7I573aSl4EomMk-FjU4nAVtt7DW8sRNBpMEyzV_FaswWeclfkyactr1DiqUr89fF1hhtp0xB2rIBqGs1YlGACS9h6eXHfUIVe6Hv2s6LbEOn5HV2iwAhWF8vbyoKyXeQw8felotciM67SmICojYH5bI_gRFIp6IpPgyVE_q7rWM4scvouuUltWWOtPnN1gzSjp9-MiAF3cf4RC0hFIgsKY0awzNjKgckL00iwqbdM8l36jqa8NEZxnDvLNqCZPw6xFp3sti4pSGnoC8uXAVoaraUL3uchXWJYqUgpDQxv2-rDkJeCD0LqEIAVhz_1FZK_ognPi0coPfUYXjwQEHKXDJR-TwCV-NLuiDuwpsscltZYZByItxOaG4N-Wj7Y0wzPZWWsdlQ0pnUBlBF7CVQUpDjxpjsBKBJQcenH_GLm4LZfjoRiu4c2enWhvzkeXU16OH3hNh_zIYG7wzPLynIsHccjMyMlACIMCWKDeOlNjGLsECJKPSuxskBUXzng-PqNRrt-LhWPkLxUkEfNnAO13M0uYVwf_vQuINtt5m00)
+
+### Lifecycle Steps
+
+1. **Initialization**: Configures the hook for communication with AI models and prepares it for dynamic interaction within the application.
+   
+2. **Dynamic Sensory Input Registration**: Enables the dynamic registration of sensory inputs, associated with specific events and actions, for customized AI interactions.
+
+3. **Event Handling**: Triggers register handler based on registered events and their associated action types, crucial for processing user inputs.
+
+4. **Contextual Processing**: Crafts prompts or queries incorporating the event's context, interaction history, current state of awareness, and any relevant tools from the toolset for AI processing.
+
+5. **Encapsulate Behavior in Task**: Encapsulates behavior within a Task and adds it to the task manager queue asynchronously.
 
 ## State Management
 
-### State Variables
+Interacts with global state managed by BrainStack, incorporating AI processing and state changes into the application's dynamic workflow.
 
-- `store`: An object representing the global state managed by BrainStack. It provides methods to access and mutate the state.
+## Methods
 
-### Methods
+- `addSensoryInput`: Registers new sensory inputs for AI processing, focusing on cognitive behavior rather than implementation details. This method now includes a prompt builder to construct context-aware prompts for AI tasks.
 
-- `getValue(fieldPath: string)`: Retrieves a value from the global state using a dot-separated path.
-- `createEventHandlerMutator(fieldPath: string)`: Returns a function to mutate deeply nested fields in the state, suitable for binding to event handlers of input elements.
+## Type Definitions
 
-## Events
+### `PromptBuilderFunction<E, A>`
 
-### Listening and Emitting
+- **Description**: Defines a function type for constructing prompts, parameterized by event (`E`) and action (`A`) types.
+- **Structure**: `(context: PromptContext<E, A>) => ReactElement | string`
 
-- `useOn(event: string, handler: Function, deps: any[])`: Registers a handler to be called when a specified event is emitted. Dependencies (`deps`) are specified to control the effect's re-subscription.
-- `store.emit(event: string, data?: any)`: Emits an event with optional data to the global event hub.
+### `PromptContext<E, A>`
 
-## Data Structures
+- **Description**: Encapsulates the context for prompt construction, including application and user state, alongside strongly typed event and action types.
+- **Properties**:
+  - `eventType`: `E` - A strongly typed event type.
+  - `actionType`: `A` - A strongly typed action type.
+  - `userState`: `Object` - The current state of the user.
+  - `applicationState`: `Object` - The global state of the application.
 
-### `BrainStackContext`
+### Properties
 
-This context object contains properties and methods exposed by `useBrainstack`, including:
+#### `promptMap`
 
-- `store`: The global state object.
-- `log`: An object providing logging methods (`info`, `error`, `verbose`).
+- **Type**: `Map<string, PromptBuilderFunction<E, A>>`
+- **Description**: Maps concatenated strings of event and action types to their respective prompt builder functions.
 
 ## Integration Points
 
-- **BrainStackProvider**: Components using `useBrainstack` must be wrapped in a `BrainStackProvider` to access the BrainStack context must be placed within `RootLayout` at `app/layout.tsx`.
-- **Event Handlers and State Mutations**: `useBrainstack` integrates closely with UI components for handling events and state mutations, facilitating a reactive user interface.
+Integrates with various parts of the application ecosystem, including state management solutions like Redux or Context API, to access and utilize application and user state in prompt construction and AI interactions.
 
 ## Error Handling
 
-- Errors in event handlers or state mutations should be caught and logged using the `log` object provided by `useBrainstack`.
+Implements robust error handling for AI interactions, tool invocations, and task management, utilizing BrainStack's event system for broadcasting errors and managing fallbacks.
 
 ## Performance Considerations
 
-- Avoid excessive deep nesting in the global state to ensure efficient state updates and retrievals.
-- Use memoization techniques where applicable to prevent unnecessary re-renders or effect executions.
+Optimizes performance by efficiently managing events, minimizing unnecessary state updates, and leveraging BrainStack's optimized state management capabilities.
 
-## Examples
+## Conclusion
 
-### Accessing Global State
+`useIBrain` represents a dynamic and modular approach to integrating AI capabilities into microapps, enhancing the system's adaptability and intelligence across different domains. Its design and implementation follow best practices in software engineering, AI integration, and React hook development, ensuring a robust solution for AI-driven application development.
 
-```javascript
-const { getValue } = useBrainStack();
-const userName = getValue('user.name');
-```
 
-### Mutating Global State
-
-```javascript
-const { createEventHandlerMutator } = useBrainStack();
-const updateUserName = createEventHandlerMutator('user.name');
-// In a component:
-<input type="text" onChange={updateUserName} />
-```
-
-### Listening to Events
-
-```javascript
-const { useOn, log } = useBrainStack();
-useOn('INCREMENT', () => {
-  log.info('INCREMENT event received!');
-  // Additional logic...
-}, []);
-```
-
-### Creating Global State
-
-To create a BrainStack instance with options, utilize the `BrainStackProvider`, and then use the `useBrainStack` hook within your application, follow the steps outlined below. This example demonstrates how to set up the `@brainstack/react` library in a React application, configure it with custom options, and access the BrainStack context within a component.
-
-#### Step 1: Installation
-
-First, ensure that `@brainstack/react` is installed in your project. If not, you can add it using npm or yarn:
-
-```bash
-npm install @brainstack/react
-# or
-yarn add @brainstack/react
-```
-
-#### Step 2: Creating a BrainStack Instance
-
-Use the `createBrainstack` function to create a new BrainStack instance with customized options. This function will return a `BrainStackProvider` component and the `useBrainStack` hook that you can use throughout your application.
-
-```javascript
-// src/BrainStackConfig.js
-import React from 'react';
-import { createBrainstack } from '@brainstack/react';
-
-// Define custom options for your BrainStack instance
-const options = {
-  eventHubOptions: [],  // Custom event hub options (if any)
-  stateOptions: { count: 1 },  // Initial state options
-  loggerOptions: [5],  // Logger options for verbosity level
-  authIntegration: {
-    // Authentication integration settings (if needed)
-  },
-};
-
-// Create the BrainStack instance
-const { BrainStackProvider, useBrainStack } = createBrainstack(options);
-
-export { BrainStackProvider, useBrainStack };
-```
-
-#### Step 3: Wrapping Your Application with `BrainStackProvider`
-
-Wrap your application or the relevant part of your application with the `BrainStackProvider`. This step is crucial as it provides the necessary context for the `useBrainStack` hook.
-
-```javascript
-// src/App.js
-import React from 'react';
-import { BrainStackProvider } from './BrainStackConfig';
-import BrainStackApp from './BrainStackApp';
-
-const App = () => {
-  return (
-    <BrainStackProvider>
-      <BrainStackApp />
-    </BrainStackProvider>
-  );
-};
-
-export default App;
-```
-
-#### Step 4: Using `useBrainStack` in Your Application
-
-Now, you can use the `useBrainStack` hook within any component that is a child of `BrainStackProvider` to access and manipulate the global state, listen to events, and use the logging functionality.
-
-```javascript
-// src/BrainStackApp.js
-import React from 'react';
-import { useBrainStack } from './BrainStackConfig';
-
-const BrainStackApp = () => {
-  const { store, log, useOn, createEventHandlerMutator, getValue } = useBrainStack();
-
-  // Example: Registering an event handler
-  useOn('INCREMENT', () => {
-    log.info('INCREMENT event received!');
-    store.mutate((s) => ({ count: s.count + 1 }));
-  });
-
-  // Example: Accessing global state
-  const count = getValue('count');
-
-  // Example: Mutating global state
-  const updateName = createEventHandlerMutator('user.name');
-
-  return (
-    <div>
-      <h1>BrainStack App</h1>
-      <p>Count: {count}</p>
-      <input type="text" placeholder="Enter your name" onChange={updateName} />
-      <button onClick={() => store.emit('INCREMENT')}>Increment</button>
-    </div>
-  );
-};
-
-export default BrainStackApp;
-```
-
-This setup demonstrates how to integrate `@brainstack/react` into your application, providing a powerful, event-driven state management system that enhances real-time collaboration features.

@@ -23,8 +23,10 @@
   - [useTaskManager](useTaskManager-Hook)
   - [useText2Speech](useText2Speech-Hook)
 - **Abstrations**
-  - [createTool](createTool)
+  - [createToolFactory](createToolFactory)
+  - [createTaskFactory](createTaskFactory)
   - [createUsePromptBuilder](createUsePromptBuilder)
+  - [createUseIBrain](createUseIBrain)
 - [**Use Cases**](Use-Cases-Summary)
   - [User Verifies iBrain's Presence](scenario1)
   - [Dynamic Contextual Inquiry with iBrain](scenario2)
