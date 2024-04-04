@@ -6,18 +6,18 @@ The Landing Page microapp is designed to serve as the gateway to the iBrain One 
 #### Core Features
 - **Interactive Pricing FAQ**: Utilizes voice recognition technology to offer a hands-free Q&A experience, addressing queries related to pricing and subscriptions.
 - **Platform Highlights**: Features immersive demonstrations and walkthroughs to showcase iBrain One's innovative functionalities.
+- - **Simplified Signup Interface**: Incorporates voice command technology to streamline the registration process, making it more convenient for users.
 
 #### Global Feature
 - **Intuitive Navigation**: Employs both voice and traditional input methods to ensure accessibility and ease of navigation throughout the platform.
 - **Custom Language Selection**: Enhances user experience by allowing preferences for language, fostering a personalized interaction with the platform.
-- **Simplified Signup Interface**: Incorporates voice command technology to streamline the registration process, making it more convenient for users.
 - **Voice Permission Tutorial**: Provides straightforward guidance on enabling voice permissions, optimizing user engagement with voice-interactive features.
 
 #### Essential Tasks
 - **AIRequestTask**: Handles AI-driven requests, facilitating dynamic interactions and responses.
 - **TalkTask**: Powers the engine behind feature demonstrations, ensuring they are both interactive and informative.
 
-#### Integral Tools
+#### Core Tools
 - **PricingTool**: Facilitates interactive discussions on subscription plans and pricing.
 - **FeatureTool**: Highlights and explains the unique features of iBrain One.
 
