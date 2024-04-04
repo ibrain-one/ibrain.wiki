@@ -35,10 +35,9 @@
   - [useCommunicationManager](useCommunicationManager-Hook)
   - [useTaskManager](useTaskManager-Hook)
   - [useIBrain](useIBrain-Hook)
-  - useAwarness
   - [useSpeech2Text](useSpeech2Text-Hook)
-
   - [useText2Speech](useText2Speech-Hook)
+  - useAwarness
 - Tasks
   - createAITask
   - createTalkTask
