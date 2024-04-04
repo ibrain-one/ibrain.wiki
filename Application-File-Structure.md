@@ -63,6 +63,10 @@ This document provides a comprehensive guide to structuring a Next.js applicatio
   - createUsePromptBuilder.ts
   - createToolFactory.ts
   - createTaskFactory.ts
+  - tools/
+      - NavigationTool.ts (Web Navigation Assistance)
+      - LanguageTool.ts (Language Switching)
+      - SignUpTool.ts (Automated Signups)
 - components/
   - ... (Reusable UI Components)
 - contexts/
