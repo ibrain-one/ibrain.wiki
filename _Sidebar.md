@@ -7,6 +7,7 @@
   - [Macro Awareness](Application-Macro-Awareness)
 - **Micro Apps**
   - [Landing Page](microapp_landing_page)
+  - [User Page](microapp_user_space_page)
   - [Database](microapp_database)
 - [**Brainstack Framework**](brainstack_framework)
   - [@brainstack/react](brainstack_react)

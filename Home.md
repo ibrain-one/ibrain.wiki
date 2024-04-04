@@ -11,6 +11,11 @@ Dive deep into the architectural design of iBrain One, exploring the high-level 
 - [High-Level Architecture](Application-High‐Level-Architecture)
 - [File Structure](Application-File-Structure)
 - [Macro Awareness](Application-Macro-Awareness)
+  
+## Micro Apps
+- [Landing Page](microapp_landing_page)
+- [User Page](microapp_user_space_page)
+- [Database](microapp_database)
 
 ## Brainstack Framework
 Discover the Brainstack Framework, a collection of packages designed to enhance your application development with state management, event handling, and logging capabilities.
