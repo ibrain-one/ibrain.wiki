@@ -63,6 +63,11 @@ Interacts with global state managed by BrainStack, incorporating AI processing a
 - **Type**: `Map<string, PromptBuilderFunction<E, A>>`
 - **Description**: Maps concatenated strings of event and action types to their respective prompt builder functions.
 
+
+## Implementation
+
+For concrete implementation details, please refer to the [createUseIBrain](createUseIBrain) factory documentation.
+
 ## Integration Points
 
 Integrates with various parts of the application ecosystem, including state management solutions like Redux or Context API, to access and utilize application and user state in prompt construction and AI interactions.
