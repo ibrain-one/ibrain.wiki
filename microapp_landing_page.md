@@ -43,9 +43,7 @@ The Landing Page microapp is designed to serve as the gateway to the iBrain One 
     - components/
       - PricingQnA.tsx (Interactive Pricing FAQs)
       - FeaturesDemo.tsx (Platform Feature Demonstrations)
-      - Navigation.tsx (User Navigation Interface)
       - LanguageSelection.tsx (Language Preference Selector)
-      - SignupForm.tsx (User Registration Form)
       - VoicePermissionGuide.tsx (Voice Permission Instructions)
     - hooks/
       - usePromptBuilder.ts (For Dynamic Prompt Construction)
