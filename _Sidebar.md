@@ -1,10 +1,24 @@
 # iBrain One Wiki
 
 - [Introduction](Introduction)
-- **Application Architecture**
-  - [High-Level Architecture](Application-High‐Level-Architecture)
+- **Cognitive Architecture**
+  - [High-Level Summary](Application-High‐Level-Architecture)
   - [File Structure](Application-File-Structure)
   - [Macro Awareness](Application-Macro-Awareness)
+  - Lifecycle
+- Memory
+  - Attention
+  - Short Term
+  - Long Term
+- Theory of Mind
+  - Expectations
+  - Non-Linear Reasoning
+  - Strategic Planning
+- Level of Trust
+  - None
+  - Fair
+  - Good
+  - Autonomous
 - **Micro Apps**
   - [Landing Page](microapp_landing_page)
   - [User Page](microapp_user_space_page)
