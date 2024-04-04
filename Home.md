@@ -21,9 +21,9 @@ Utilize custom React hooks designed for seamless integration with iBrain One's e
 - [Overview](hooks)
 
 ## Abstractions
-Learn about the abstractions provided by iBrain One, including tools for creating dynamic, reusable components and functionalities.
+Learn about the abstractions provided by iBrain One, including tools, factory for creating dynamic, reusable components and functionalities.
 - [Creating Tools with createTool](createTool)
-- [createUsePromptBuilder](createUsePromptBuilder)
+- [Create Prompt Builder with createUsePromptBuilder](createUsePromptBuilder)
 
 ## Use Cases
 Explore the practical applications of iBrain One through detailed programming use cases designed for testing. These scenarios illustrate the adaptability and effectiveness of iBrain One in addressing diverse programming challenges and complex problem-solving tasks.
