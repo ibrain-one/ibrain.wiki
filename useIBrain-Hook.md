@@ -145,21 +145,61 @@ interface TIBrainOutput<E, A, TArgs, TResult> {
 With the types defined, we can now create the `createUseIBrain` factory function. This function will initialize the useIBrain hook with the necessary API key and AI integration settings. It will return an object containing the `addSensoryInput` method, which allows for dynamic registration of sensory inputs based on the specified event and action types, along with the relevant tools.
 
 ```typescript
-function createUseIBrain<E, A, TArgs, TResult>(
-  config: TIBrainInput
-): TIBrainOutput<E, A, TArgs, TResult> {
-  // Initialization logic here...
-  // For example, setting up the connection with the OpenAI API using the provided apiKey and aiIntegration
-
-  const addSensoryInput = (input: TIBrainAddSensoryInput<E, A, TArgs, TResult>): void => {
-    // Registration logic for sensory inputs...
-    // This could involve setting up event listeners for the specified eventType
-    // and defining the behavior based on the actionType and tools provided
-  };
-
-  // Return the interface with the addSensoryInput method
-  return { addSensoryInput };
+// Define the configuration type for initializing useIBrain
+interface TIBrainInput {
+  apiKey: string;
+  aiIntegration: 'openai' | 'togetherai';
 }
+
+// Define the output type of the createUseIBrain factory function
+interface TIBrainOutput<E, A, TArgs, TResult> {
+  addSensoryInput: (input: TIBrainAddSensoryInput<E, A, TArgs, TResult>) => void;
+}
+
+// Define the type for adding sensory input
+interface TIBrainAddSensoryInput<E, A, TArgs, TResult> {
+  eventType: E;
+  actionType: A;
+  tools: ToolDefinition<TArgs, TResult>[];
+}
+
+// Define a tool definition type for the sake of completeness
+interface ToolDefinition<TArgs, TResult> {
+  name: string;
+  description: string;
+  execute: (args: TArgs) => Promise<TResult>;
+}
+
+// The createUseIBrain function is now a higher-order function
+function createUseIBrain<E, A, TArgs, TResult>(config: TIBrainInput) {
+  // Initialization logic here, such as setting up the connection with the OpenAI API
+  console.log(`Initializing useIBrain with API Key: ${config.apiKey} and AI Integration: ${config.aiIntegration}`);
+
+  // The function returned from createUseIBrain acts as the hook
+  return function useIBrain() {
+    // Hook logic here
+
+    const addSensoryInput = (input: TIBrainAddSensoryInput<E, A, TArgs, TResult>): void => {
+      // Registration logic for sensory inputs
+      console.log(`Registering sensory input for eventType: ${input.eventType} and actionType: ${input.actionType}`);
+      // This could involve setting up event listeners for the specified eventType
+      // and defining the behavior based on the actionType and tools provided
+    };
+
+    // Return the interface with the addSensoryInput method
+    return { addSensoryInput };
+  };
+}
+
+// Example Implementation
+const useCustomIBrain = createUseIBrain<{ eventType: string; actionType: string; }, any, any, any>({
+  apiKey: "your-api-key",
+  aiIntegration: "openai",
+});
+
+// Now useCustomIBrain is a hook that can be used within components or other hooks
+const { addSensoryInput } = useCustomIBrain();
+
 ```
 
 ### Usage Example
@@ -178,10 +218,12 @@ const processUserMessageTool: ToolDefinition<{ message: string }, void> = {
 };
 
 // Initialize useIBrain with API key and AI integration
-const { addSensoryInput } = createUseIBrain<"communication.user.new", "hear", { message: string }, void>({
+const useIBrain  = createUseIBrain<"communication.user.new", "hear", { message: string }, void>({
   apiKey: "your-openai-api-key",
   aiIntegration: "openai",
 });
+
+const { addSensoryInput } = useIBrian()
 
 // Register a sensory input for handling new user communications
 addSensoryInput({
@@ -250,12 +292,14 @@ Due to the complexity and integration depth of `useIBrain`, example usage will p
 
 ```typescript
 // Example initialization and usage of useIBrain for a microapp
-const microAppIBrain = createUseIBrain<ActionType, EventType>({
+const useMicroAppIBrain = createUseIBrain<ActionType, EventType>({
   apiKey: "your-api-key",
   aiIntegration: "openai",
 });
 
-microAppIBrain.addSensoryInput({
+const {addSensoryInput} = useMicroAppIBrain()
+
+addSensoryInput({
   eventType: "communication.user.new",
   actionType: "hear",
   tools: [/* Array of tools relevant to this microapp */],
@@ -303,10 +347,12 @@ type EventType = 'communication.user.query';
 type ActionType = 'respond';
 
 // Initialize useIBrain with the necessary configuration
-const { addSensoryInput } = createUseIBrain<EventType, ActionType, QueryArgs, QueryResult>({
+const useIBrain = createUseIBrain<EventType, ActionType, QueryArgs, QueryResult>({
   apiKey: "your-openai-api-key",
   aiIntegration: "openai",
 });
+
+const { addSensoryInput }  = useIBrain()
 
 // Register the sensory input for responding to user queries
 addSensoryInput({
