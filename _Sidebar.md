@@ -33,10 +33,18 @@
   - [useBrainstack](useBrainstack-Hook)
   - [useDevtools](useDevtools)
   - [useCommunicationManager](useCommunicationManager-Hook)
-  - [useIBrain](useIBrain-Hook)
-  - [useSpeech2Text](useSpeech2Text-Hook)
   - [useTaskManager](useTaskManager-Hook)
+  - [useIBrain](useIBrain-Hook)
+  - useAwarness
+  - [useSpeech2Text](useSpeech2Text-Hook)
+
   - [useText2Speech](useText2Speech-Hook)
+- Tasks
+  - createAITask
+  - createTalkTask
+- Tools
+  - LanguageTool
+  - NavigationTool
 - **Abstrations**
   - [createToolFactory](createToolFactory)
   - [createTaskFactory](createTaskFactory)
@@ -52,5 +60,3 @@
   - [Task](standard_task_definition)
   - [Tool](standard_tool_definition)
   - [Use Case Scenario](standard_usercase_scenario_definition)
-
-
