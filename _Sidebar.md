@@ -1,4 +1,4 @@
-# iBrain One Wiki
+# [iBrain One Wiki](Home)
 
 - [Introduction](Introduction)
 - **Cognitive Architecture**
