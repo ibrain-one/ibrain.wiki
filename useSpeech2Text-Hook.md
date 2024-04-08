@@ -23,8 +23,13 @@ State management is handled through BrainStack for emitting events. The hook its
 
 ## Events
 
-- **`speech2text.result`**: Emitted when new transcription is available.
-  - **Payload**: `TSpeech2TextResultEvent` - Contains the transcribed text.
+Certainly! Below is an updated markdown table that includes not only the event names and their descriptions but also a column for the payload data structure, where applicable, based on the provided code snippets and inferred functionality:
+
+| Event Name           | Description                                                                                   | Payload Data Structure                |
+|----------------------|-----------------------------------------------------------------------------------------------|---------------------------------------|
+| `speech2text.result` | Emitted when speech recognition produces text, carrying the recognized text as its payload.   | `{ text: string }`                    |
+
+This table aims to provide a clearer understanding of the events, their roles within the application, and the structure of data (payload) that they carry or expect. The payload data structure column is based on the provided code snippets and logical inferences about the application's functionality.
 
 ## Data Structures
 

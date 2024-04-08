@@ -65,8 +65,12 @@ This setup demonstrates how to provide custom processing functions for both user
 ## Events
 
 - **Emitting**:
-  - `communication.user.new`: Indicates a new user communication, processed by custom handlers, has been added.
-  - `communication.ai.new`: Indicates a new AI communication, processed by custom handlers, has been added.
+
+| Event Name           | Description                                                                                   | Payload Data Structure                |
+|----------------------|-----------------------------------------------------------------------------------------------|---------------------------------------|
+| `communication.user` | Emitted when a user communication is added, signifying new user input that needs processing.  | `{ text: string }`                    |
+| `communication.ai`   | Emitted when an AI (or assistant) communication is added, indicating an AI-generated response or message. | `{ text: string }`                    |
+
 
 ## Potential Improvements
 

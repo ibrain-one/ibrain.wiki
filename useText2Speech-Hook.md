@@ -18,9 +18,15 @@ Leverages BrainStack for global state management, particularly for language sett
 
 ## Events
 
-- **Listening for `speakOn: string[]`**: Subscribes to an array of event names to trigger speech synthesis. The text for speech is expected in the event's payload.
-- **Emitting `text2speech.talking`**: Signals the start of speech synthesis, with no payload.
-- **Emitting `text2speech.silent`**: Indicates the completion of speech synthesis, with no payload.
+Certainly! Below is an updated markdown table that includes not only the event names and their descriptions but also a column for the payload data structure, where applicable, based on the provided code snippets and inferred functionality:
+
+| Event Name           | Description                                                                                   | Payload Data Structure                |
+|----------------------|-----------------------------------------------------------------------------------------------|---------------------------------------|
+| `speech.speaking`    | Emitted before the application starts the text-to-speech process, indicating speech initiation. | none. |
+| `speech.silent`      | Emitted after the text-to-speech process has completed, indicating that the application is now silent. | none. |
+
+
+This table aims to provide a clearer understanding of the events, their roles within the application, and the structure of data (payload) that they carry or expect. The payload data structure column is based on the provided code snippets and logical inferences about the application's functionality.
 
 ## Integration Points
 
